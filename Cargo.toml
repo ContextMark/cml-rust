@@ -1,0 +1,15 @@
+[package]
+name = "cml"
+version = "0.9.0"
+edition = "2021"    # 指定使用 Rust 2021 版本
+description = "CML (Context Mark Language) 核心语法编解码的 Rust 实现"
+license = "MIT"
+authors = ["ContextMark"]
+
+[dependencies]
+base58 = "0.2.0"
+base64 = "0.22.0"
+rustc-serialize = "0.3.24"
+
+[dev-dependencies]
+tokio-test = "0.4"
