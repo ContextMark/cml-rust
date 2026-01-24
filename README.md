@@ -5,7 +5,7 @@
 ## Quick Start
 
 ```rust
-use cml::{new, CMLDouble};
+use cml_rust::{new, CMLDouble};
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let c_double = new(vec![

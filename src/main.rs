@@ -1,5 +1,5 @@
-use cml::internal::fragments_impl::CmlFragmentsExt;
-use cml::*;
+use cml_rust::internal::fragments_impl::CmlFragmentsExt;
+use cml_rust::*;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     println!("=== CML Rust 版本测试 ===");
